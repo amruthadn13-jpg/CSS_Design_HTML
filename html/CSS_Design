@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Library</title>
+
+        <style>
+            body{
+                margin: 0;
+                background-color:#f2f2f2 ;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                
+            }
+
+            header{
+                background-color:palevioletred;
+                text-align: center;
+                color: white;
+                padding: 20px;
+                transition: 0.3s;
+            }
+
+            .navbar{
+                background-color: black;
+                display: flex;
+                justify-content: center;
+
+            }
+
+            .navbar a{
+                color:white;
+                text-decoration: none;
+                padding: 14px 20px;
+            }
+
+        .navbar a:hover{
+            background-color: gray;
+        }
+
+        .book-container{
+            display: flex;
+            justify-content: space-around;
+            margin-top:30px;
+        }
+
+        .book{
+            background-color: whitesmoke;
+            border-radius: 10px;
+            padding: 20px;
+            width:200px;
+            text-align: center;
+            box-shadow: 0px 4px 10px gray;
+            transition: 0.3s;
+
+        }
+
+
+        @media(max-width:786px){
+            .book-container{
+                flex-direction: column;
+                align-items:center;
+            }
+        }
+
+        .book:hover{
+            transform:scale(1.05);
+        }
+
+        button{
+            background-color:darkblue;
+            color: white;
+            border:none;
+            padding: 10px;
+            margin-top: 10px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+        button:hover{
+            background-color:skyblue;
+        }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <h1>Library Management System</h1>
+        </header>
+
+        <div class="navbar">
+            <a href="#">Home</a>
+            <a href="#">Add Book</a>
+            <a href="#">View Book</a>
+            <a href="#">Borrow Book</a>
+            <a href="#">Return Book</a>
+        </div>
+
+        <div class="book-container">
+            <div class="book">
+                <h3>harry Potter</h3>
+                <p>Author: J. K. Rowling</p>
+                <button>Borrow</button>
+            </div>
+
+            <div class="book">
+                <h3>Atomic Habits</h3>
+                <p>Author: James Clear</p>
+                <button>Borrow</button>
+            </div>
+
+            <div class="book">
+                <h3>The Alchemist</h3>
+                <p>Author: Paulo Coelho</p>
+                <button>Borrow</button>
+            </div>
+
+            <div class="book">
+                <h3>Rich Dad Poor Dad</h3>
+                <p>Author: Robert T. Kiyosaki</p>
+                <button>Borrow</button>
+            </div>
+        </div>
+    </body>
+</html>
+
+
+
